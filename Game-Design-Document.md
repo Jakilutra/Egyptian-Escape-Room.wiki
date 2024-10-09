@@ -1,1 +1,1 @@
-# Ancient Cursed Collection 
+# Ancient Cursed Collecting
