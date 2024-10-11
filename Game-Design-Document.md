@@ -20,7 +20,7 @@ The player character moves through different variants of gemstones to collect th
 
 Each puzzle has a different time limit for all 5 sets. If the player doesn’t clear the puzzle within the time limit, a curse activates. For early puzzles, this will just swap the colours around of the variants of how they appear until collected; but in later puzzles, it can also remove rare variants within a set, and also change the appearance of multiple variants to a certain colour. 
 
-## Replay-ability
+## Replayability
 
 
 
