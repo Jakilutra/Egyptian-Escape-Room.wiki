@@ -14,7 +14,7 @@ WASD movement. Movement in a direction causes the player character to speed up u
 
 ## Core Gameplay Mechanic
 
-The player character moves through different variants of gemstones to collect them. These gemstones spawn at different rates: 40% for Green, 30% for Bronze, 20% for Silver, 9% for Gold and 1% for light Blue (diamond colour) and in different locations depending on the puzzle in question. These spawn in sets—once the player collects a set, another set is generated. Each set will generally be more difficult to collect than the previous set. The rarity of the gemstones collected determines its value—each puzzle requires a certain total to be deposited in a statue to open up the next puzzle. 
+The player character moves through different variants of gemstones to collect them. These gemstones spawn at different rates: 40% for Green, 30% for Bronze, 20% for Silver, 9% for Gold and 1% for light Blue (diamond colour) and in different locations depending on the puzzle in question. These spawn in 5 different sets—once the player collects a set, another set is generated. Each set will generally be more difficult to collect than the previous set. The rarity of the gemstones collected determines its value—each puzzle requires a certain total to be deposited in a statue to open up the next puzzle. 
 
 
 
