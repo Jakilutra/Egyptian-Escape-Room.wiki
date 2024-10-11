@@ -8,3 +8,7 @@ One day, the female protagonist, who is an archaeologist, uncovers part of the r
 
 The aim of the game is to move her to collect coloured variants of gemstones in an efficient way and under a time limit which varies for each puzzle. Failure to acquire the necessary gem stone variants within the time limit results in the serpent god’s curse activating, which swaps the colours around of the gemstones randomly. This means the player won’t be able to tell, outside of their memory, which gemstone variants they are collecting, resulting in a further delay. The player is rewarded with items for collecting the necessary gemstone variants to complete the puzzles. These items can be used to make successive puzzles or subsections of puzzles easier, or be hoarded for a collector/completionist achievement.
 
+## Controls
+
+WASD movement. Movement in a direction causes the player character to speed up until they hit a maximum speed.
+
