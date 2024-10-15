@@ -12,7 +12,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 
 ### Controls
 
-WASD movement in 8 directions. Movement in a direction causes the player character to speed up until they hit a maximum speed.
+The player character will be controlled by standard WASD keys for movement, being able to move in 8 directions. Movement in a direction causes the player character to speed up until they hit a maximum speed.
 
 ### Core Gameplay Mechanic
 
