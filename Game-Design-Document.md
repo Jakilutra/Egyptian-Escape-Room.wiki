@@ -4,7 +4,7 @@
 
 Ancient Cursed Collecting is a 2D action-adventure video game featuring escape room gameplay.
 
-It is set in modern day, but features an ancient Egyptian temple built in a Hellenistic style.
+It is set in modern day, but it features an ancient Egyptian temple built in an ancient Hellenistic style.
 
 One day, the female protagonist, an archaeologist, uncovers part of the roof of this temple buried beneath the sands of the Sahara desert. While kneeling on top of this roof, she claws away at the sand to reveal the head of a statue of a snake. At first, she hypothesises that this could be a temple for Apep, also known as Apophis, the god of disorder. But as she uncovers more of the snake, she notices something strange—the markings on the snake don’t resemble any native Egyptian species. Instead, they appear to resemble those of an anaconda! She attempts to stand, but stumbles and falls down a chute, plunging her deep inside the temple. A series of puzzles now stand in the way of her escaping a series of rooms within the temple—and making it out alive.
 
