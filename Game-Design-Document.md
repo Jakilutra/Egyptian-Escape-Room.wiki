@@ -1,6 +1,6 @@
 # Ancient Cursed Collecting
 
-## Summary
+## Overview
 
 Ancient Cursed Collecting is a 2D action-adventure video game featuring escape room puzzles. 
 
