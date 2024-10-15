@@ -12,7 +12,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 
 ### Controls
 
-WASD movement. Movement in a direction causes the player character to speed up until they hit a maximum speed.
+WASD movement in 8 directions. Movement in a direction causes the player character to speed up until they hit a maximum speed.
 
 ### Core Gameplay Mechanic
 
@@ -32,8 +32,11 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 
 Each puzzle will be activated by tracing a shape that will be revealed by a cryptic clue. The player character will light up the last 10 steps to enable a shape to be seen. These clues will be game objects hidden in cages that require a key to unlock after clearing a puzzle, except for the first clue.
 
-* Puzzle 1 — Square of 5 steps that encloses the South West corner.
+* Puzzle 1 — Half-Square of 5 steps that encloses the South West corner.
 * Puzzle 2 — 
+* Puzzle 3 —
+* Puzzle 4 —
+* Puzzle 5 -
 
 ### Replayability
 
