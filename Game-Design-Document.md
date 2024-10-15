@@ -13,7 +13,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 ### Controls
 
 * The player character’s movement will be controlled by standard WASD keys.
-* Holding up to 2 adjacent keys will allow for 8 directions of movement, 45 degrees apart.
+* Holding down up to 2 adjacent keys will allow for 8 directions of movement, 45 degrees apart.
 * Movement in a direction causes the player character to speed up until they hit a maximum speed.
 
 ### Core Gameplay Mechanic
