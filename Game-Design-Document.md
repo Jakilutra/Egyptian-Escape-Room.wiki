@@ -28,6 +28,13 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 * Fantastic! — For clearing the third set within 60% of the time limit.
 * Super Amazing! — For clearing the fifth set within the time limit.
 
+### Puzzle Activation
+
+Each puzzle will be activated by tracing a shape that will be revealed by a cryptic clue. The player character will light up the last 10 steps to enable a shape to be seen. These clues will be game objects hidden in cages that require a key to unlock after clearing a puzzle, except for the first clue.
+
+* Puzzle 1 — Square of 5 steps that encloses the South West corner.
+* Puzzle 2 — 
+
 ### Replayability
 
 
