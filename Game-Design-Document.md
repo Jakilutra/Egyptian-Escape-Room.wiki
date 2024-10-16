@@ -46,17 +46,15 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 
 ### Puzzle Activation
 
-* Each puzzle apart from the first is activated by tracing a shape revealed by a cryptic clue. 
-* 5 tiles are lit up to highlight the tracing of these shapes. These tiles correspond to the latest 5 locations of the player character.
-* Once the correct tiles have been lit up, a 3-2-1 countdown starts, allowing for the player to prepare for a fast start to their run.
-* The cryptic clues are assigned to game objects hidden in cages which require a key to unlock.
-* These cages appear once a puzzle is started, in the starting area. Once a puzzle is cleared, the player receives the key to unlock the cage.
+Each puzzle apart from the first is activated by tracing a shape revealed by a cryptic clue.  5 tiles are lit up to highlight the tracing of these shapes. These tiles correspond to the latest 5 locations of the player character. Once the correct tiles have been lit up, a 3-2-1 countdown starts, allowing for the player to prepare for a fast start to their run.
+
+The cryptic clues are assigned to game objects hidden in cages which require a key to unlock. These cages appear once a puzzle is started, in the starting area. Once a puzzle is cleared, the player receives the key to unlock the cage.
 
 * Puzzle 1 — Trace a right angle of 5 steps that encloses the South West corner.
-* Puzzle 2 — 
-* Puzzle 3 —
-* Puzzle 4 —
-* Puzzle 5 -
+* Puzzle 2 — Trace a vertical line of 5 steps by the North West corner.
+* Puzzle 3 — Trace a T-shape of 5 steps by the North East corner.
+* Puzzle 4 — Trace a U-shape of 5 steps by the South East corner.
+* Puzzle 5 - Trace a diamond (rotated square) shape with 5 steps in the centre of the room.
 
 ### Replayability
 
