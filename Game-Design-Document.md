@@ -25,7 +25,7 @@ These gemstones spawn at the following rates:
 * 30% for Bronze
 * 20% for Silver
 * 9% for Gold
-* 1% for light Blue (diamond colour).
+* 1% for Diamond Blue
 
 Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set is generally more difficult to collect than the previous set. 
 
