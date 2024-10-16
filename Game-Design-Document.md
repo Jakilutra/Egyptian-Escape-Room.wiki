@@ -2,7 +2,7 @@
 
 ## Overview
 
-Ancient Cursed Collecting is a 2D action-adventure video game featuring escape room gameplay.
+Ancient Cursed Collecting is a 2D top-down action-adventure video game featuring escape room gameplay.
 
 The story is set in modern day, but is centred around an Egyptian temple built in an ancient Hellenistic style.
 
