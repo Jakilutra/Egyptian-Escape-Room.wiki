@@ -15,6 +15,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * The player character’s movement is controlled by standard WASD keys.
 * Holding down 1 key or 2 adjacent keys allows for a total of 8 directions of movement, 45 degrees apart.
 * Movement in a direction causes the player character to speed up until they hit a maximum speed.
+* The ‘P’ key is used to quick restart a puzzle and its timer.
 
 ### Core Gameplay Mechanic
 
