@@ -8,17 +8,26 @@ The story is set in modern day, but is centred around an Egyptian temple built i
 
 One day, the female protagonist, an archaeologist, uncovers part of the roof of this temple buried beneath the sands of the Sahara desert. While kneeling on top of this roof, she claws away at the sand to reveal the head of a statue of a snake. At first, she hypothesises that this could be a temple for Apep, also known as Apophis, the god of disorder. But as she uncovers more of the snake, she notices something strange—the markings on the snake don’t resemble any native Egyptian species. Instead, they appear to resemble those of an anaconda! She attempts to stand, but stumbles and falls down a chute, plunging her deep inside the temple. A series of puzzles now stand in the way of her escaping the temple and making it out alive!
 
-Each puzzle revolves around moving her to collect coloured variants of gemstones in an efficient way and under a time limit which varies for each puzzle. Failure to acquire the necessary gem stone variants within the time limit results in the serpent god’s curse activating, which swaps the colours around of the gemstones randomly. This means the player won’t be able to tell, outside of memorising, which gemstone variants they are collecting, perhaps resulting in further delay. The player is rewarded with items for completing the puzzles after they collect the necessary gemstones. These items can be used to make successive puzzles or subsections of puzzles easier, or be hoarded for a collector/completionist achievement.
+Each puzzle revolves around moving her to collect coloured variants of gemstones in an efficient way and under a time limit which varies for each puzzle. Failure to acquire the necessary gem stone variants within the time limit results in the serpent god’s curse activating, which swaps the colours around of the gemstones randomly. This means the player is not able to tell, outside of memorising, which gemstone variants they are collecting, perhaps resulting in further delay. The player is rewarded with items for completing the puzzles after they collect the necessary gemstones. These items can be used to make successive puzzles or subsections of puzzles easier, or be hoarded for a collector/completionist achievement.
 
 ### Controls
 
-* The player character’s movement will be controlled by standard WASD keys.
-* Holding down 1 key or 2 adjacent keys will allow for 8 directions of movement, 45 degrees apart.
+* The player character’s movement is controlled by standard WASD keys.
+* Holding down 1 key or 2 adjacent keys allows for a total of 8 directions of movement, 45 degrees apart.
 * Movement in a direction causes the player character to speed up until they hit a maximum speed.
 
 ### Core Gameplay Mechanic
 
-The player character moves through different variants of gemstones to collect them. These gemstones spawn at different rates: 40% for Green, 30% for Bronze, 20% for Silver, 9% for Gold and 1% for light Blue (diamond colour) and in different locations depending on the puzzle in question. These spawn in 5 different sets—once the player collects a set, another set is generated. Each set will generally be more difficult to collect than the previous set. The rarity of the gemstones collected determines its value—each puzzle requires a certain total to be deposited in a statue to open up the next puzzle. The fifth set repeats if the player is unable to amass this total value.
+The player character moves through different variants of gemstones to collect them. These gemstones spawn at the following rates:
+* 40% for Green
+* 30% for Bronze
+* 20% for Silver
+* 9% for Gold
+* 1% for light Blue (diamond colour).
+
+Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set will generally be more difficult to collect than the previous set. 
+
+The rarity of the gemstones collected determines its value—each puzzle requires a certain total to be deposited in a statue to open up the next puzzle. The fifth set repeats if the player is unable to amass this total value.
 
 ### The Curse Mechanic
 
