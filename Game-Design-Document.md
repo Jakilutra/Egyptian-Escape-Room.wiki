@@ -38,7 +38,9 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 ### Motivational Comments
 
 * Nice Job! — For clearing the first set within 20% of the time limit.
-* Fantastic! — For clearing the third set within 60% of the time limit.
+* Great! - For clearing the second set within 40% of the time limit.
+* Excellent! - For clearing the third set within 60% of the time limit.
+* Fantastic! — For clearing the fourth set within 80% of the time limit.
 * Super Amazing! — For clearing the fifth set within the time limit.
 
 ### Puzzle Activation
