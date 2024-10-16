@@ -18,7 +18,9 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 
 ### Core Gameplay Mechanic
 
-The player character moves through different variants of gemstones to collect them. These gemstones spawn at the following rates:
+The player character moves through different variants of gemstones to collect them. 
+
+These gemstones spawn at the following rates:
 * 40% for Green
 * 30% for Bronze
 * 20% for Silver
