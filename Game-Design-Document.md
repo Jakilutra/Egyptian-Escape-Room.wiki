@@ -27,7 +27,7 @@ These gemstones spawn at the following rates:
 * 9% for Gold
 * 1% for light Blue (diamond colour).
 
-Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set will generally be more difficult to collect than the previous set. 
+Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set is generally more difficult to collect than the previous set. 
 
 The rarity of the gemstones collected determines its value—each puzzle requires a certain total to be deposited in a statue to open up the next puzzle. The fifth set repeats if the player is unable to amass this total value.
 
