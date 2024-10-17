@@ -58,7 +58,11 @@ Once the correct tiles have been lit up, a 3-2-1 countdown starts, allowing for 
 
 ### Replayability
 
-The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times.
+The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times and reward good execution and strategy.
+
+Alongside this, the puzzles can be repeatedly played to accumulate more of an item. There’s a cap of 9 for each item in the inventory, except for the keys and clues which are only obtainable once. The amount of an item in the inventory turns gold to signify a cap is reached. A percentage completion count also appears in the inventory.
+
+This strikes a balance between completion (a state that should be accessible to most given enough time investment) and the endless pursuit of perfection in the form of faster times. 
 
 ### The Inventory 
 
