@@ -64,7 +64,7 @@ Alongside this, the puzzles can be repeatedly played to accumulate more of an it
 
 This strikes a balance between completion (a state that should be accessible to most given enough time investment) and the endless pursuit of perfection in the form of faster times. 
 
-### The Inventory 
+## The Inventory 
 
 
 
