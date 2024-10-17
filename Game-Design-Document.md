@@ -58,6 +58,8 @@ Once the correct tiles have been lit up, a 3-2-1 countdown starts, allowing for 
 
 ### Replayability
 
+The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times.
+
 ### The Inventory 
 
 
