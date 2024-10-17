@@ -56,7 +56,7 @@ Each puzzle apart from the first is activated by tracing a shape revealed by a c
 
 Once the correct tiles have been lit up, a 3-2-1 countdown starts, allowing for the player to prepare for a fast start to their run. As for the cryptic clues, they are tied to game objects hidden in cages requiring a key to unlock. These cages appear once a puzzle is started, in the starting area; and once a puzzle is cleared, the player receives the key to enable the cage to be unlocked.
 
-### Replayability
+## Replayability
 
 The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times and reward good execution and strategy.
 
