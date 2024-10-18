@@ -77,5 +77,6 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 #### Disorder Items
 
 * Staff of Set – The gemstones are shuffled.
-
+* Ankh of Anubis – 
+* Eye of Apep – All gates currently locked will open, and all gates currently open will lock.
 
