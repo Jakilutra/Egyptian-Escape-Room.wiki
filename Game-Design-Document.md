@@ -66,8 +66,8 @@ This strikes a balance between completion (a state that should be accessible to 
 
 ## The Inventory 
 
-
-
+Halo of Ra
+Crook of Osiris
 
 
 
