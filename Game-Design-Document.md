@@ -68,8 +68,14 @@ This strikes a balance between completion (a state that should be accessible to 
 
 Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 
+#### Anti-Curse Items
+
 * Crook of Osiris — Movement is faster when the curse activates.
 * Beak of Thoth — Delays the curse for 10 seconds.
 * Halo of Ra — Prevents the curse from activating for a set of a puzzle.
+
+#### Disorder Items
+
+* Staff of Set – The gemstones are shuffled.
 
 
