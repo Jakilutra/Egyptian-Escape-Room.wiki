@@ -64,10 +64,12 @@ Alongside this, the puzzles can be repeatedly played to accumulate more of an it
 
 This strikes a balance between completion (a state that should be accessible to most given enough time investment) and the endless pursuit of perfection in the form of faster times. 
 
-## The Inventory 
+## The Inventory
 
-* Halo of Ra
-* Crook of Osiris
+Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 
+* Crook of Osiris — Movement is faster when the curse activates.
+* Beak of Thoth — Delays the curse for 10 seconds.
+* Halo of Ra — Prevents the curse from activating for a set of a puzzle.
 
 
