@@ -65,7 +65,7 @@ Once the correct tiles have been lit up, a 3-2-1 countdown starts, allowing for 
 
 ## Replayability
 
-The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times and reward good execution and strategy.
+The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times and rewards good execution and strategy.
 
 Alongside this, the puzzles can be repeatedly played to accumulate more of an item. There’s a cap of 9 for each item in the inventory, except for the keys and clues which are only obtainable once. The amount of an item in the inventory turns gold to signify a cap is reached. A percentage completion count also appears in the inventory. When it’s maxed out, the temple can be escaped.
 
@@ -73,23 +73,17 @@ This strikes a balance between completion (a state that should be accessible to 
 
 ## The Inventory
 
-### Gemstones
+### Gemstones [💎]
 
-* $${\color{#00A550}Green}$$
+* $${\color{#00A550}Green}$$, $${\color{#CE8946}Bronze}$$, $${\color{#88878b}Silver}$$, $${\color{#FFD700}Gold}$$, and $${\color{#71d8ef}Diamond}$$.
 
-* $${\color{#CE8946}Bronze}$$
+#### Clues [?]
 
-* $${\color{#88878b}Silver}$$
-* $${\color{#FFD700}Gold}$$
-* $${\color{#71d8ef}Diamond}$$
+* Anubis’s Clue, Set’s Clue, Apep’s Clue, and Apep’s 2nd Clue, and Mysterious Clue.
 
-### Clues [?]
+#### Keys [🗝]
 
-* Anubis’s Clue
-* Set’s Clue
-* Apep’s Clue
-* Apep’s 2nd Clue
-* Yacumama’s Clue
+* Anubis’s Key, Set’s Key, Apep’s Key, and Apep’s 2nd Key.
 
 ### Power-ups
 
