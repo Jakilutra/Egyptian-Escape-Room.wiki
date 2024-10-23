@@ -73,9 +73,9 @@ This strikes a balance between completion (a state that should be accessible to 
 
 ## The Inventory
 
-#### Gemstones [💎]
+#### Spare Gemstones [💎]
 
-These are spare gemstones that you can collect that aren’t fed to the snake statue at the end of a puzzle.
+These are spare gemstones that the statue gives back. It gives back 5 of these per puzzle, with the same rates as before.
 
 * $${\color{#00A550}Green}$$, $${\color{#CE8946}Bronze}$$, $${\color{#88878b}Silver}$$, $${\color{#FFD700}Gold}$$, and $${\color{#71d8ef}Diamond}$$.
 
@@ -127,4 +127,4 @@ Rather than triggering based on the point thresholds, the gemstone locations and
 
 ## Puzzle 5: Yacumama’s Final Test
 
-This final puzzle 
+In the final puzzle, all the mechanics from the previous puzzles are used, in addition to rotating parts of the floor.
