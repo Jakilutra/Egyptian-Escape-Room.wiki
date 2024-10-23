@@ -20,7 +20,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 ### Damage / Health
 
 * The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
-* Certain obstacles will cause a heart to be removed when the player character collides with them.
+* Snakes cause a heart to be removed when the player character collides with them.
 
 ### Core Gameplay Mechanic
 
@@ -93,4 +93,12 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 
 ## Puzzle 1: Anubis’s Scales
 
-This puzzle centres around gates being locked and unlocked based on the current total of gemstones collected so far. The strategy will be to trigger this locking and unlocking at the right points in order to minimise the time spent clearing the puzzle.
+This puzzle centres around gates being locked and unlocked based on the current points collected so far. The strategy will be to trigger this locking and unlocking at the right points in order to minimise the time spent clearing the puzzle.
+
+## Puzzle 2: Set’s Shuffling
+
+This puzzle focuses on gemstones being shuffled around when certain points thresholds are reached. Similar to the first puzzle, triggering the shuffling at the right point warrants some planning; but in addition, memorising the shuffled patterns of gemstones will help too.
+
+## Puzzle 3: Apep’s Snakes
+
+
