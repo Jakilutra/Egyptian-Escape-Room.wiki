@@ -131,4 +131,4 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 
 ## Escape the Temple!
 
-With your inventory maxxed out, it’s time to escape!
+With your inventory maxed out, it’s time to escape!
