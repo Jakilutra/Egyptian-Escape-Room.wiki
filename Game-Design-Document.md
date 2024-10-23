@@ -80,7 +80,8 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 * Ankh of Anubis [☥: Underworld Guide God]  – All gates currently locked will open, and all gates currently open will lock.
 * Eye of Apep [𓁹: Snake God] –  Movement oscillates between fast and slow, 5 seconds at a time.
 
-### Boost Items
+#### Boost Items
 
-
-
+* Torch of Isis [╿: Healing Goddess] — Recovers 1 heart (20% health) after every set of a puzzle.
+* 
+*
