@@ -34,7 +34,7 @@ The rarity of the gemstones collected determines its value—each puzzle require
 
 ### The Curse Mechanic
 
-Each puzzle has a different time limit to complete all 5 sets. If the player doesn’t clear the puzzle within the time limit, a curse activates. For early puzzles, this will just swap the colours around of the variants of how they appear until collected; but in later puzzles, it can also remove rare variants within a set, and also change the appearance of multiple variants to a certain colour. 
+Each puzzle has a different time limit to complete all 5 sets. If the player doesn’t clear the puzzle within the time limit, a curse activates. For early puzzles, this will just swap the colours around of the variants of how they appear until collected; but in later puzzles, it can also remove rare variants within a set, and also change the appearance of multiple variants to a certain colour. The time limit will start again after the curse activates, but this time when the times runs out, the plyer is forced to restart.
 
 ### Motivational Comments
 
@@ -77,6 +77,8 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 #### Disorder Items
 
 * Staff of Set – The gemstones are shuffled.
-* Ankh of Anubis – 
-* Eye of Apep – All gates currently locked will open, and all gates currently open will lock.
+* Ankh of Anubis – All gates currently locked will open, and all gates currently open will lock.
+* Eye of Apep –  Movement oscillates between fast and slow, 5 seconds at a time.
+
+### 
 
