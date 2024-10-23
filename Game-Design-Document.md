@@ -17,6 +17,10 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * Movement in a direction causes the player character to speed up until they hit a maximum speed.
 * The ‘P’ key is used to quickly restart a puzzle and its timer.
 
+### Damage / Health
+
+There will be five hearts for every puzzle. Certain obstacles will cause a heart to be removed when collided with.
+
 ### Core Gameplay Mechanic
 
 The player character moves through different variants of gemstones to collect them. 
@@ -72,16 +76,16 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 
 * Crook of Osiris [𓋿: Resurrection God] — Movement is faster when the curse activates.
 * Beak of Thoth [☾: Moon God] — Delays the curse for 10 seconds.
-* Halo of Ra [☼: Sun God] — Prevents the curse from activating for a set of a puzzle.
+* Halo of Ra [☼: Sun God] — Prevents the curse from activating for the remainder of the set.
 
 #### Disorder Items
 
 * Staff of Set [𓌁: Desert God] – The gemstones are shuffled.
-* Ankh of Anubis [☥: Underworld Guide God]  – All gates currently locked will open, and all gates currently open will lock.
+* Ankh of Anubis [☥: Afterlife Guide God]  – All gates currently locked will open, and all gates currently open will lock.
 * Eye of Apep [𓁹: Snake God] –  Movement oscillates between fast and slow, 5 seconds at a time.
 
-#### Boost Items
+#### Health Items
 
-* Torch of Isis [╿: Healing Goddess] — Recovers 1 heart (20% health) after every set of a puzzle.
-* 
-*
+* Torch of Isis [╿: Healing Goddess] — Recovers 1 heart (20% health) after every set.
+* Feather of Shu: [𓆃: Wind God] — Movement is faster for the remainder of the set.
+* Star of Nut [✷: Sky Goddess] — Takes no damage for the remainder of the set.
