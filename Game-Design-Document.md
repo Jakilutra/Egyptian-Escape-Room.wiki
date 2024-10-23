@@ -83,7 +83,7 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 
 * Staff of Set [𓌁: Desert God] – The gemstones are shuffled.
 * Ankh of Anubis [☥: Afterlife Guide God]  – All gates currently locked will open, and all gates currently open will lock.
-* Eye of Apep [𓁹: Snake God] –  Movement oscillates between fast and slow, 5 seconds at a time.
+* Eye of Apep [𓁹: Snake God] –  Movement oscillates back and forth between fast and slow, 5 seconds periods.
 
 #### Health Items [❤︎]
 
