@@ -75,6 +75,8 @@ This strikes a balance between completion (a state that should be accessible to 
 
 #### Gemstones [💎]
 
+These are spare gemstones that you can collect that aren’t fed to the snake statue at the end of a puzzle.
+
 * $${\color{#00A550}Green}$$, $${\color{#CE8946}Bronze}$$, $${\color{#88878b}Silver}$$, $${\color{#FFD700}Gold}$$, and $${\color{#71d8ef}Diamond}$$.
 
 #### Clues [?]
