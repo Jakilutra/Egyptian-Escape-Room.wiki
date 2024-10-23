@@ -27,15 +27,15 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 The player character moves through different variants of gemstones [💎] to collect them. 
 
 These gemstones spawn at the following rates:
-* 40% for Green 🟩
-* 30% for Bronze 🟧
-* 20% for Silver ⬜
-* 9% for Gold 🟨
-* 1% for Diamond Blue 🟦
+* 40% for Green 🟩 - worth 1 point.
+* 30% for Bronze 🟧 — worth 10 points.
+* 20% for Silver ⬜ — worth 50 points.
+* 9% for Gold 🟨 — worth 500 points.
+* 1% for Diamond Blue 🟦 — worth 1000 points.
 
 Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set is generally more difficult to collect than the previous set. 
 
-The rarity of the gemstones collected determines its value—each puzzle requires a certain total to be deposited in a statue to open up the next puzzle. The fifth set repeats if the player is unable to amass this total value.
+The rarity of the gemstones collected determines its value—each puzzle requires a certain amount of points to be deposited in a statue in order to clear it. The fifth set repeats if the player is unable to amass this number of points.
 
 ### The Curse Mechanic
 
@@ -90,3 +90,7 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 * Torch of Isis [╿: Healing Goddess] — Recovers 1 heart (20% health) after every set.
 * Feather of Shu: [𓆃: Wind God] — Movement is faster for the remainder of the set.
 * Star of Nut [✷: Sky Goddess] — Takes no damage for the remainder of the set.
+
+## Puzzle 1: Anubis’s Scales
+
+This puzzle centres around gates being locked and unlocked based on the current total of gemstones collected so far in 
