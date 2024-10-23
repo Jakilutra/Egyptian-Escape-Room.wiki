@@ -27,11 +27,11 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 The player character moves through different variants of gemstones [💎] to collect them. 
 
 These gemstones spawn at the following rates:
-* 40% for Green 🟩 - worth 1 point.
-* 30% for Bronze 🟧 — worth 10 points.
-* 20% for Silver ⬜ — worth 50 points.
-* 9% for Gold 🟨 — worth 500 points.
-* 1% for Diamond Blue 🟦 — worth 1000 points.
+* 40% for **$${\color{#00A550}Green}$$** — worth 1 point
+* 30% for $${\color{#CE8946}Bronze}$$ — worth 10 points
+* 20% for $${\color{#88878b}Silver}$$ — worth 50 points
+* 9% for $${\color{#FFD700}Gold}$$ — worth 500 points
+* 1% for **$${\color{#71d8ef}Diamond}$$** — worth 1000 points
 
 Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set is generally more difficult to collect than the previous set. 
 
