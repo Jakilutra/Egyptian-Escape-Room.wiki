@@ -49,7 +49,9 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 * Fantastic! – For clearing the fourth set within 80% of the time limit.
 * Super Amazing! – For clearing the fifth set within the time limit.
 
-### Puzzle Activation
+### Overworld
+
+#### Puzzle Activation
 
 Each puzzle apart from the first is activated by tracing a shape revealed by a cryptic clue.  5 tiles are lit up to highlight the tracing of these shapes. These tiles correspond to the latest 5 locations of the player character.
 
