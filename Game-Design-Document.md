@@ -93,4 +93,4 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 
 ## Puzzle 1: Anubis’s Scales
 
-This puzzle centres around gates being locked and unlocked based on the current total of gemstones collected so far. The strategy will be to trigger this locking and unlocking at the right point in order to minimise the time spent clearing the puzzle.
+This puzzle centres around gates being locked and unlocked based on the current total of gemstones collected so far. The strategy will be to trigger this locking and unlocking at the right points in order to minimise the time spent clearing the puzzle.
