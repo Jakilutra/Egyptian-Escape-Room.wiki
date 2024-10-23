@@ -73,13 +73,13 @@ This strikes a balance between completion (a state that should be accessible to 
 
 ## The Inventory
 
-### Gemstones [💎]
+#### Gemstones [💎]
 
 * $${\color{#00A550}Green}$$, $${\color{#CE8946}Bronze}$$, $${\color{#88878b}Silver}$$, $${\color{#FFD700}Gold}$$, and $${\color{#71d8ef}Diamond}$$.
 
 #### Clues [?]
 
-* Anubis’s Clue, Set’s Clue, Apep’s Clue, and Apep’s 2nd Clue, and Mysterious Clue.
+* Anubis’s Clue, Set’s Clue, Apep’s Clue, Apep’s 2nd Clue, and Mysterious Clue.
 
 #### Keys [🗝]
 
