@@ -67,13 +67,31 @@ Once the correct tiles have been lit up, a 3-2-1 countdown starts, allowing for 
 
 The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times and reward good execution and strategy.
 
-Alongside this, the puzzles can be repeatedly played to accumulate more of an item. There’s a cap of 9 for each item in the inventory, except for the keys and clues which are only obtainable once. The amount of an item in the inventory turns gold to signify a cap is reached. A percentage completion count also appears in the inventory.
+Alongside this, the puzzles can be repeatedly played to accumulate more of an item. There’s a cap of 9 for each item in the inventory, except for the keys and clues which are only obtainable once. The amount of an item in the inventory turns gold to signify a cap is reached. A percentage completion count also appears in the inventory. When it’s maxed out, the temple can be escaped.
 
-This strikes a balance between completion (a state that should be accessible to most given enough time investment) and the endless pursuit of perfection in the form of faster times. 
+This strikes a balance between completion (a state that should be accessible to most given enough time investment) and the endless pursuit of perfection in the form of faster times.
 
 ## The Inventory
 
-Although the player can store up to 9 of an item, only 1 can be used per puzzle.
+### Gemstones
+
+* $${\color{#00A550}Green}$$
+* $${\color{#CE8946}Bronze}$$
+* $${\color{#88878b}Silver}$$
+* $${\color{#FFD700}Gold}$$
+* $${\color{#71d8ef}Diamond}$$
+
+### Clues [?]
+
+* Anubis’s Clue
+* Set’s Clue
+* Apep’s Clue
+* Apep’s 2nd Clue
+* Yacumama’s Clue
+
+### Power-ups
+
+Although the player can store up to 9 of an item, only 1 of each power-up can be used per puzzle.
 
 #### Anti-Curse Items [☉]
 
@@ -103,4 +121,12 @@ This puzzle focuses on gemstones being shuffled around when certain points thres
 
 ## Puzzle 3: Apep’s Snakes
 
+This puzzle introduces enemy snakes, while featuring the gates and shuffling introduced in the previous puzzles.
 
+## Puzzle 4: Apep’s Revenge
+
+Rather than triggering based on the point thresholds, the gemstone locations and gates now have two different states, each triggering one another 10 seconds apart.
+
+## Puzzle 5: Yacumama’s Final Test
+
+This final puzzle 
