@@ -19,7 +19,8 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 
 ### Damage / Health
 
-The player will start with five hearts [❤︎❤︎❤︎❤︎❤︎] and not exceed this amount for every puzzle. Certain obstacles will cause a heart to be removed when collided with.
+* The player will start with five hearts [❤︎❤︎❤︎❤︎❤︎] and not exceed this amount for every puzzle. 
+* Certain obstacles will cause a heart to be removed when collided with.
 
 ### Core Gameplay Mechanic
 
