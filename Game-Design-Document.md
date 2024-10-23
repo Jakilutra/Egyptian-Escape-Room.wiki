@@ -19,7 +19,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 
 ### Damage / Health
 
-* The player will start with five hearts [❤︎❤︎❤︎❤︎❤︎] and not exceed this amount for every puzzle. 
+* The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
 * Certain obstacles will cause a heart to be removed when the player character collides with them.
 
 ### Core Gameplay Mechanic
@@ -85,7 +85,7 @@ Although the player can store up to 9 of an item, only 1 can be used per puzzle.
 * Ankh of Anubis [☥: Afterlife Guide God]  – All gates currently locked will open, and all gates currently open will lock.
 * Eye of Apep [𓁹: Snake God] –  Movement oscillates back and forth between fast and slow, 5 seconds periods.
 
-#### Health Items [❤︎]
+#### Health Items [♥︎]
 
 * Torch of Isis [╿: Healing Goddess] — Recovers 1 heart (20% health) after every set.
 * Feather of Shu: [𓆃: Wind God] — Movement is faster for the remainder of the set.
