@@ -108,7 +108,7 @@ Although the player can store up to 9 of an item, only 1 of each power-up can be
 #### Health Items [♥︎]
 
 * Torch of Isis [╿: Healing Goddess] — Recovers 1 heart (20% health) after every set.
-* Feather of Shu: [𓆃: Wind God] — Movement is faster for the remainder of the set.
+* Feather of Shu: [𓆃: Wind God] — Movement is faster for one set but only at full health.
 * Star of Nut [✷: Sky Goddess] — Takes no damage for the remainder of the set.
 
 ## Puzzle 1: Anubis’s Scales
