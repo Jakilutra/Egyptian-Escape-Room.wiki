@@ -49,11 +49,17 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 * Fantastic! – For clearing the fourth set within 80% of the time limit.
 * Super Amazing! – For clearing the fifth set within the time limit.
 
-### Overworld
+## Replayability
+
+The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times and rewards good execution and strategy.
+
+Alongside this, the puzzles can be repeatedly played to accumulate more of an item. There’s a cap of 9 for each item in the inventory, except for the keys and clues which are only obtainable once. The amount of an item in the inventory turns gold to signify a cap is reached. A percentage completion count also appears in the inventory. When it’s maxed out, the temple can be escaped.
+
+This strikes a balance between completion (a state that should be accessible to most given enough time investment) and the endless pursuit of perfection in the form of faster times.
+
+## Overworld
 
 ![IMG_1914](https://github.com/user-attachments/assets/07b7c157-ab50-4bfa-bc1f-aabcfffd4cae)
-
-
 
 #### Puzzle Activation
 
@@ -66,14 +72,6 @@ Each puzzle apart from the first is activated by tracing a shape revealed by a c
 * Puzzle 5 – Trace a cross shape with 5 steps in the centre of the room.
 
 Once the correct tiles have been lit up, a 3-2-1 countdown starts, allowing for the player to prepare for a fast start to their run. As for the cryptic clues, they are tied to game objects hidden in cages requiring a key to unlock. These cages appear once a puzzle is started, in the starting area; and once a puzzle is cleared, the player receives the key to enable the cage to be unlocked.
-
-## Replayability
-
-The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times and rewards good execution and strategy.
-
-Alongside this, the puzzles can be repeatedly played to accumulate more of an item. There’s a cap of 9 for each item in the inventory, except for the keys and clues which are only obtainable once. The amount of an item in the inventory turns gold to signify a cap is reached. A percentage completion count also appears in the inventory. When it’s maxed out, the temple can be escaped.
-
-This strikes a balance between completion (a state that should be accessible to most given enough time investment) and the endless pursuit of perfection in the form of faster times.
 
 ## The Inventory
 
