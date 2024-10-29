@@ -33,6 +33,8 @@ These gemstones spawn at the following rates:
 * 9% for $${\color{#FFD700}Gold}$$ — worth 500 points
 * 1% for **$${\color{#71d8ef}Diamond}$$** — worth 1000 points
 
+The odds of spawning change based on the amount still ‘in the bag’. Gemstones aren’t put back in the bag until a puzzle is completed.
+
 Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set is generally more difficult to collect than the previous set. 
 
 The rarity of the gemstones collected determines its value—each puzzle requires a certain amount of points to be deposited in a statue in order to clear it. The fifth set repeats if the player is unable to amass this number of points.
