@@ -117,8 +117,7 @@ Although the player can store up to 9 of an item, only 1 of each power-up can be
 
 This puzzle centres around gates being locked and unlocked based on the current points collected so far. The strategy will be to trigger this locking and unlocking at the right points in order to minimise the time spent clearing the puzzle.
 
-![IMG_1918](https://github.com/user-attachments/assets/dc55e165-d7d3-4ae3-9678-a5cbb68ea058)
-
+![IMG_1919](https://github.com/user-attachments/assets/5675c776-eb48-459b-a526-e7267767ae1f)
 
 ## Puzzle 2: Set’s Shuffling
 
