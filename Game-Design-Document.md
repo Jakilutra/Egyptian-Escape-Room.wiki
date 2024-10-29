@@ -115,7 +115,7 @@ Although the player can store up to 9 of an item, only 1 of each power-up can be
 
 ## Puzzle 1: Anubis’s Scales
 
-This puzzle centres around gates being locked and unlocked based on the current points collected so far. The strategy will be to trigger this locking and unlocking at the right points in order to minimise the time spent clearing the puzzle.
+This puzzle centres around gates being locked and unlocked based on the current points collected so far. The strategy is to trigger this locking and unlocking at the right points in order to minimise the time spent clearing the puzzle.
 
 ![IMG_1919](https://github.com/user-attachments/assets/5675c776-eb48-459b-a526-e7267767ae1f)
 
