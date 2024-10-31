@@ -16,6 +16,8 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * Holding down 1 key or 2 adjacent keys allows for a total of 8 directions of movement, 45 degrees apart.
 * Movement in a direction causes the player character to speed up until they hit a maximum speed.
 * The ‘P’ key is used to quickly restart a puzzle and its timer.
+* The inventory screen is accessible by Space.
+* WASD keys are used to navigate through the power-ups, ‘M’ consumes/activates a power-up.
 
 ### Damage / Health
 
