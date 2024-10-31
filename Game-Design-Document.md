@@ -121,6 +121,9 @@ This puzzle centres around gates being locked and unlocked based on the current 
 
 ![IMG_1919](https://github.com/user-attachments/assets/5675c776-eb48-459b-a526-e7267767ae1f)
 
+![IMG_1923](https://github.com/user-attachments/assets/1ee78fb2-936f-4199-b3f4-b0bb5db26718)
+
+
 ## Puzzle 2: Set’s Shuffling
 
 This puzzle focuses on gemstones being shuffled around when certain points thresholds are reached. Similar to the first puzzle, triggering the shuffling at the right point warrants some planning; but in addition, memorising the shuffled patterns of gemstones will help too.
