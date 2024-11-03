@@ -56,20 +56,6 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 * Fantastic! – For clearing the fourth set within 80% of the time limit.
 * Super Amazing! – For clearing the fifth set within the time limit.
 
-### Sounds Checklist
-
-* Receiving gems
-* Receiving damage
-* Receiving items
-* Equipping a power up
-* Locking and unlocking gates and cages
-* Triggering a shuffle/state change/rotation
-* Snake moving
-* Clearing sets
-* Starting and clearing puzzles
-* Countdown
-* Motivational comments
-
 ## Replayability
 
 The puzzles are designed to be replayed in order for the player to obtain faster times. The variants of gemstones are shuffled, but in a constrained way that tries to prevent very unlikely events being necessary for the best times and rewards good execution and strategy.
@@ -167,3 +153,18 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 ## Escape the Temple!
 
 With your inventory maxed out, it’s time to escape!
+
+## Sounds Checklist
+
+* Receiving gems
+* Receiving damage
+* Receiving items
+* Equipping a power up
+* Locking and unlocking gates and cages
+* Triggering a shuffle/state change/rotation
+* Snake moving
+* Clearing sets
+* Starting and clearing puzzles
+* Curse Activation
+* Countdown
+* Motivational comments
