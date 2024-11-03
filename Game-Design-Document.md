@@ -25,7 +25,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
 * Snakes cause a heart to be removed when the player character collides with them.
 * The player has an invincibility period where their character flashes white for 2 seconds after a heart is lost.
-* Snakes home in when they are 2 or less tiles away.
+* Snakes home in on the player when they are 2 or less tiles away.
 
 ### Core Gameplay Mechanic
 
