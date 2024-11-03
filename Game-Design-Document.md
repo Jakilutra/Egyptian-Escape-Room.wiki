@@ -38,7 +38,7 @@ These gemstones spawn at the following rates:
 
 The odds of spawning change based on the amount still ‘in the bag’. Gemstones aren’t put back in the bag until a puzzle is completed.
 
-Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set is generally more difficult to collect than the previous set. 
+Each puzzle has a different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set is generally more difficult to collect than the previous set. 
 
 The rarity of the gemstones collected determines its value—each puzzle requires a certain amount of points to be deposited in a statue in order to clear it.
 
@@ -141,7 +141,7 @@ This puzzle focuses on gemstones being shuffled around when certain points thres
 
 This puzzle introduces enemy snakes, while featuring the gates and shuffling introduced in the previous puzzles.
 
-![IMG_1943](https://github.com/user-attachments/assets/955e9c20-85de-4f8c-9b05-41159896d732)
+![IMG_1950](https://github.com/user-attachments/assets/7662ddfb-c1d0-4505-a8de-4d9b9a1dc177)
 ![IMG_1949](https://github.com/user-attachments/assets/af67a567-791f-437c-936d-a7d262e06526)
 
 
