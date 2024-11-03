@@ -17,13 +17,18 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * Movement in a direction causes the player character to speed up until they hit a maximum speed.
 * The ‘P’ key is used to quickly restart a puzzle and its timer.
 * The inventory screen is accessible by Space.
-* WASD keys are used to navigate through the power-ups, ‘M’ consumes/activates a power-up.
+* WASD keys are used to navigate through highlighted power-ups, and ‘M’ consumes/activates a power-up.
 
 ### Damage / Health
 
 * The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
 * Snakes cause a heart to be removed when the player character collides with them.
+* The player has an invincibility period where their character flashes white for 2 seconds after a heart is lost.
 * Snakes home in when they are 2 or less tiles away.
+
+### Sounds
+
+* Sounds for receiving damage; receiving items and gems; equipping a power up; unlocking gates and cages; and clearing sets and puzzles.
 
 ### Core Gameplay Mechanic
 
