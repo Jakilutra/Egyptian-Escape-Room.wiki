@@ -18,7 +18,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * The ‘P’ key is used to quickly restart a puzzle and its timer.
 * The inventory screen is accessible by Space.
 * WASD keys are used to navigate through highlighted power-ups, and ‘M’ consumes/activates a power-up.
-* Most of the level is displayed at once, but the camera follows the player.
+* A quarter of the room is displayed at once, but the camera follows the player.
 
 ### Health & Enemy Damage
 
