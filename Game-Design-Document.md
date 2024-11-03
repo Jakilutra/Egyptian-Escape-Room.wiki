@@ -10,7 +10,7 @@ One day, the female protagonist, an archaeologist, uncovers part of the roof of 
 
 Each puzzle revolves around moving her to collect coloured variants of gemstones in an efficient way and under a time limit which varies for each puzzle. Failure to acquire the necessary gem stone variants within the time limit results in the serpent god’s curse activating, which swaps the colours around of the gemstones randomly. This means the player is not able to tell, outside of memorising, which gemstone variants they are collecting, perhaps resulting in further delay. The player is rewarded with items for completing the puzzles after they collect the necessary gemstones. These items can be used to make successive puzzles or subsections of puzzles easier, or be hoarded for a collector/completionist achievement.
 
-### Controls
+### Controls & Camera
 
 * The player character’s movement is controlled by standard WASD keys.
 * Holding down 1 key or 2 adjacent keys allows for a total of 8 directions of movement, 45 degrees apart.
@@ -18,8 +18,9 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * The ‘P’ key is used to quickly restart a puzzle and its timer.
 * The inventory screen is accessible by Space.
 * WASD keys are used to navigate through highlighted power-ups, and ‘M’ consumes/activates a power-up.
+* Most of the level will be displayed at once, but the camera will follow the player.
 
-### Damage / Health
+### Health & Enemy Damage
 
 * The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
 * Snakes cause a heart to be removed when the player character collides with them.
@@ -66,6 +67,7 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 * Snake moving
 * Clearing sets
 * Starting and clearing puzzles
+* Countdown
 
 ## Replayability
 
