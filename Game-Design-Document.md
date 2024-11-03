@@ -22,7 +22,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 
 #### The Inventory
 
-* The inventory screen is accessible by Space. It takes up the whole camera view.
+* The inventory screen is accessible by toggling with Space. It takes up the whole camera view.
 * WASD keys are used to navigate through highlighted power-ups, and ‘M’ consumes/activates a power-up.
 
 ### Core Gameplay Mechanic
