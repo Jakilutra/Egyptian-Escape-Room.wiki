@@ -23,7 +23,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 
 * The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
 * Snakes cause a heart to be removed when the player character collides with them.
-* Snakes home in when 2 or less tiles away.
+* Snakes home in when they are 2 or less tiles away.
 
 ### Core Gameplay Mechanic
 
