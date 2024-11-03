@@ -65,7 +65,7 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 * Triggering a shuffle/state change/rotation
 * Snake moving
 * Clearing sets
-* Clearing puzzles
+* Starting and clearing puzzles
 
 ## Replayability
 
