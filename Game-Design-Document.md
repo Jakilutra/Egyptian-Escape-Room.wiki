@@ -25,13 +25,6 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * The inventory screen is accessible by Space. It takes up the whole camera view.
 * WASD keys are used to navigate through highlighted power-ups, and ‘M’ consumes/activates a power-up.
 
-### Health & Enemy Damage
-
-* The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
-* Snakes cause a heart to be removed when the player character collides with them.
-* The player has an invincibility period where their character flashes white for 2 seconds after a heart is lost.
-* Snakes home in on the player when they are 2 or less tiles away.
-
 ### Core Gameplay Mechanic
 
 The player character moves through different variants of gemstones [💎] to collect them. 
@@ -52,6 +45,13 @@ The rarity of the gemstones collected determines its value—each puzzle require
 ### The Curse Mechanic
 
 Each puzzle has a different time limit to complete all 5 sets. If the player doesn’t clear the puzzle within the time limit, a curse activates. For early puzzles, this will just swap the colours around of the variants of how they appear until collected; but in later puzzles, it can change the appearance of multiple variants to a certain colour. The timer will start again after the curse activates, but when the times runs out for a second time, the player is force-restarted.
+
+### Health & Enemy Damage
+
+* The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
+* Snakes cause a heart to be removed when the player character collides with them.
+* The player has an invincibility period where their character flashes white for 2 seconds after a heart is lost.
+* Snakes home in on the player when they are 2 or less tiles away.
 
 ### Motivational Comments
 
