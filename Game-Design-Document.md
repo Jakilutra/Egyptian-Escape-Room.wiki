@@ -26,9 +26,16 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * The player has an invincibility period where their character flashes white for 2 seconds after a heart is lost.
 * Snakes home in when they are 2 or less tiles away.
 
-### Sounds
+### Sounds Checklist
 
-* Sounds for receiving damage; receiving items and gems; equipping a power up; unlocking gates and cages; and clearing sets and puzzles.
+* Receiving damage
+* Receiving items
+* Equipping a power up
+* Locking and unlocking gates and cages
+* Triggering a shuffle/state change/rotation
+* Snake
+* Clearing sets
+* Clearing puzzles
 
 ### Core Gameplay Mechanic
 
