@@ -26,18 +26,6 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * The player has an invincibility period where their character flashes white for 2 seconds after a heart is lost.
 * Snakes home in when they are 2 or less tiles away.
 
-### Sounds Checklist
-
-* Receiving gems
-* Receiving damage
-* Receiving items
-* Equipping a power up
-* Locking and unlocking gates and cages
-* Triggering a shuffle/state change/rotation
-* Snake moving
-* Clearing sets
-* Clearing puzzles
-
 ### Core Gameplay Mechanic
 
 The player character moves through different variants of gemstones [💎] to collect them. 
@@ -66,6 +54,18 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 * Excellent! – For clearing the third set within 60% of the time limit.
 * Fantastic! – For clearing the fourth set within 80% of the time limit.
 * Super Amazing! – For clearing the fifth set within the time limit.
+
+### Sounds Checklist
+
+* Receiving gems
+* Receiving damage
+* Receiving items
+* Equipping a power up
+* Locking and unlocking gates and cages
+* Triggering a shuffle/state change/rotation
+* Snake moving
+* Clearing sets
+* Clearing puzzles
 
 ## Replayability
 
