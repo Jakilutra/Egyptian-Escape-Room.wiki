@@ -28,6 +28,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 
 ### Sounds Checklist
 
+* Receiving gems
 * Receiving damage
 * Receiving items
 * Equipping a power up
