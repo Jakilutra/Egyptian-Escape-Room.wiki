@@ -140,7 +140,7 @@ This puzzle focuses on gemstones being shuffled around when certain points thres
 This puzzle introduces enemy snakes, while featuring the gates and shuffling introduced in the previous puzzles.
 
 ![IMG_1943](https://github.com/user-attachments/assets/955e9c20-85de-4f8c-9b05-41159896d732)
-![IMG_1945](https://github.com/user-attachments/assets/102c6b41-3d4f-4e34-b9e7-39e95082367f)
+![IMG_1947](https://github.com/user-attachments/assets/857d5bf3-1a7a-4046-9cd7-d81f3321d235)
 
 
 
