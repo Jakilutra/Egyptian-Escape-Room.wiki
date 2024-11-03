@@ -53,11 +53,11 @@ The odds of spawning change based on the amount still ‘in the bag’. Gemstone
 
 Each puzzle has a slightly different set of locations where the gemstones spawn. The gemstones spawn in 5 different sets—once the player collects a set, another set is generated. Each set is generally more difficult to collect than the previous set. 
 
-The rarity of the gemstones collected determines its value—each puzzle requires a certain amount of points to be deposited in a statue in order to clear it. The fifth set repeats if the player is unable to amass this number of points.
+The rarity of the gemstones collected determines its value—each puzzle requires a certain amount of points to be deposited in a statue in order to clear it.
 
 ### The Curse Mechanic
 
-Each puzzle has a different time limit to complete all 5 sets. If the player doesn’t clear the puzzle within the time limit, a curse activates. For early puzzles, this will just swap the colours around of the variants of how they appear until collected; but in later puzzles, it can also remove rare variants within a set, and also change the appearance of multiple variants to a certain colour. The timer will start again after the curse activates, but when the times runs out for a second time, the player is force-restarted.
+Each puzzle has a different time limit to complete all 5 sets. If the player doesn’t clear the puzzle within the time limit, a curse activates. For early puzzles, this will just swap the colours around of the variants of how they appear until collected; but in later puzzles, it can change the appearance of multiple variants to a certain colour. The timer will start again after the curse activates, but when the times runs out for a second time, the player is force-restarted.
 
 ### Motivational Comments
 
