@@ -49,10 +49,10 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 
 ### Health & Enemy Damage
 
-* The player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and not exceed this amount for every puzzle. 
-* Snakes cause a heart to be removed when the player character collides with them.
+* For every puzzle, the player will start with five hearts [♥︎♥︎♥︎♥︎♥︎] and never exceed this amount. 
+* Snake enemies cause a heart to be removed when the player character collides with them.
 * The player has an invincibility period where their character flashes white for 2 seconds after a heart is lost.
-* Snakes home in on the player when they are 2 or less tiles away.
+* Snake enemies home in on the player when they are 2 or less tiles away.
 
 ### Motivational Comments
 
