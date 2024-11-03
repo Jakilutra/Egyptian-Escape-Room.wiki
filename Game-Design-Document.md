@@ -45,6 +45,10 @@ The rarity of the gemstones collected determines its value—each puzzle require
 
 Each puzzle has a different time limit to complete all 5 sets. If the player doesn’t clear the puzzle within the time limit, a curse activates. For early puzzles, this will just swap the colours around of the variants of how they appear until collected; but in later puzzles, it can also remove rare variants within a set, and also change the appearance of multiple variants to a certain colour. The timer will start again after the curse activates, but when the times runs out for a second time, the player is force-restarted.
 
+### Enemies
+
+The only enemies will be snakes, featured in the later puzzles. These home in when the player character is 2 tiles away and deal a heart’s worth of damage if collided with.
+
 ### Motivational Comments
 
 * Nice Job! – For clearing the first set within 20% of the time limit.
