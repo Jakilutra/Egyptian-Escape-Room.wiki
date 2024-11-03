@@ -10,7 +10,7 @@ One day, the female protagonist, an archaeologist, uncovers part of the roof of 
 
 Each puzzle revolves around moving her to collect coloured variants of gemstones in an efficient way and under a time limit which varies for each puzzle. Failure to acquire the necessary gem stone variants within the time limit results in the serpent god’s curse activating, which swaps the colours around of the gemstones randomly. This means the player is not able to tell, outside of memorising, which gemstone variants they are collecting, perhaps resulting in further delay. The player is rewarded with items for completing the puzzles after they collect the necessary gemstones. These items can be used to make successive puzzles or subsections of puzzles easier, or be hoarded for a collector/completionist achievement.
 
-### Controls & Camera
+### Controls & Interface
 
 #### The Escape Room
 
@@ -19,6 +19,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * Movement in a direction causes the player character to speed up until they hit a maximum speed.
 * The ‘P’ key is used to quickly restart a puzzle and its timer.
 * A quarter of the room is displayed at once, with the camera following the player.
+* There is a timer and health bar displayed at the top of the screen.
 
 #### The Inventory
 
