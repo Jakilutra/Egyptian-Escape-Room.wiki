@@ -132,15 +132,12 @@ This puzzle focuses on gemstones being shuffled around when certain points thres
 ![IMG_1929](https://github.com/user-attachments/assets/b27d0077-e157-4074-b005-c31272d32ddf)
 ![IMG_1933](https://github.com/user-attachments/assets/aa86fad6-d09b-4dc0-b5c2-23b188ef39f1)
 
-
-
-
 ## Puzzle 3: Apep’s Snakes
 
 This puzzle introduces enemy snakes, while featuring the gates and shuffling introduced in the previous puzzles.
 
 ![IMG_1943](https://github.com/user-attachments/assets/955e9c20-85de-4f8c-9b05-41159896d732)
-![IMG_1947](https://github.com/user-attachments/assets/857d5bf3-1a7a-4046-9cd7-d81f3321d235)
+![IMG_1949](https://github.com/user-attachments/assets/af67a567-791f-437c-936d-a7d262e06526)
 
 
 
