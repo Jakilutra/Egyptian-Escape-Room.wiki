@@ -68,7 +68,7 @@ Each puzzle has a different time limit to complete all 5 sets. If the player doe
 * Clearing sets
 * Starting and clearing puzzles
 * Countdown
-* Motivational Comments
+* Motivational comments
 
 ## Replayability
 
