@@ -71,7 +71,7 @@ This strikes a balance between completion (a state that should be accessible to 
 
 ## Overworld
 
-![IMG_1914](https://github.com/user-attachments/assets/07b7c157-ab50-4bfa-bc1f-aabcfffd4cae)
+![IMG_1961](https://github.com/user-attachments/assets/ce08cc4d-2ad2-433c-8b94-067a49bb3288)
 
 #### Puzzle Activation
 
