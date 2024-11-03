@@ -34,7 +34,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * Equipping a power up
 * Locking and unlocking gates and cages
 * Triggering a shuffle/state change/rotation
-* Snake Moving
+* Snake moving
 * Clearing sets
 * Clearing puzzles
 
