@@ -130,9 +130,7 @@ This puzzle centres around gates being locked and unlocked based on the current 
 
 ![IMG_1963](https://github.com/user-attachments/assets/3788f9f1-d561-44f0-89d4-7ae185d171e6)
 
-![IMG_1966](https://github.com/user-attachments/assets/2952f98c-01a5-4e32-907e-e2201c397f65)
-
-
+![IMG_1966](https://github.com/user-attachments/assets/1fb2d25e-9ffc-4a53-96c2-04c72fd6db80)
 
 ## Puzzle 2: Set’s Shuffling
 
