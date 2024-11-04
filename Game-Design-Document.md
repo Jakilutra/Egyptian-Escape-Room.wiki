@@ -152,7 +152,7 @@ This puzzle introduces enemy snakes, while featuring the gates and shuffling int
 
 ## Puzzle 4: Apep’s Revenge
 
-Rather than triggering based on the point thresholds, the gemstone locations and gates now have two different states, each triggering one another 10 seconds apart.
+Rather than triggering based on the point thresholds, the gemstone locations and gates now have two different states, each triggering one another 10 seconds apart. 
 
 ## Puzzle 5: Yacumama’s Final Test
 
