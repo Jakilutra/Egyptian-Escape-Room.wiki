@@ -146,7 +146,7 @@ This puzzle introduces enemy snakes, while featuring the gates and shuffling int
 
 ![IMG_1957](https://github.com/user-attachments/assets/5e5d83eb-46af-4422-89f4-4fd2f23566f6)
 
-![IMG_1968](https://github.com/user-attachments/assets/877889a1-77ef-4d6b-9898-c20e1952716b)
+![IMG_1972](https://github.com/user-attachments/assets/21b98031-f199-487a-83f6-30a3528aabd9)
 
 
 ## Puzzle 4: Apep’s Revenge
