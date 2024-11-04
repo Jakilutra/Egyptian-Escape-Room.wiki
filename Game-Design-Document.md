@@ -19,7 +19,7 @@ Each puzzle revolves around moving her to collect coloured variants of gemstones
 * Movement in a direction causes the player character to speed up until they hit a maximum speed.
 * The ‘P’ key is used to quickly restart a puzzle and its timer.
 * A quarter of the room is displayed at once, with the camera following the player.
-* There is a timer and health bar displayed at the top of the screen.
+* There is a timer, as well as a points total and health bar displayed at the top of the screen.
 
 #### The Inventory
 
