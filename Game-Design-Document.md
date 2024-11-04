@@ -138,8 +138,7 @@ This puzzle focuses on gemstones being shuffled around when certain points thres
 
 ![IMG_1970](https://github.com/user-attachments/assets/154ddeaf-8700-4881-9684-a9e3d59dee50)
 
-![IMG_1972](https://github.com/user-attachments/assets/e3774369-aeb6-4620-a851-c7c50a950402)
-
+![IMG_1975](https://github.com/user-attachments/assets/bad2c221-f9bf-423f-b8ea-98e3fcc16cac)
 
 ## Puzzle 3: Apep’s Snakes
 
