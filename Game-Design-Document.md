@@ -154,6 +154,9 @@ This puzzle introduces enemy snakes, while featuring the gates and shuffling int
 
 Rather than triggering based on the point thresholds, the gemstone locations and gates now have two different states, each triggering one another 10 seconds apart. 
 
+![IMG_1975](https://github.com/user-attachments/assets/32e0dd12-57fe-43ca-8e23-ecae46758bd5)
+
+
 ## Puzzle 5: Yacumama’s Final Test
 
 In the final puzzle, all the mechanics from the previous puzzles are used, in addition to rotating parts of the floor.
