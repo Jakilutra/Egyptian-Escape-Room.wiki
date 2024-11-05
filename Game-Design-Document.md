@@ -165,7 +165,8 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 
 ![IMG_1985](https://github.com/user-attachments/assets/08e2b6ca-7fdc-4509-8a58-3eb6d8d3410c)
 
-![IMG_1987](https://github.com/user-attachments/assets/05177751-dd1f-4de6-9dd8-6ed5dd87c0c2)
+![IMG_1989](https://github.com/user-attachments/assets/f0e2c657-c1d2-456d-947b-e6e3faa80a2c)
+
 
 ## Escape the Temple!
 
