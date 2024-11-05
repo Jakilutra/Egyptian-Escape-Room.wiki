@@ -1,5 +1,9 @@
 # Ancient Cursed Collecting
 
+![IMG_1997](https://github.com/user-attachments/assets/e56faf4e-de71-4bb2-ad4c-060f8260a0fd)
+<br/>&emsp; &emsp; &emsp; &emsp; &emsp;_Art by Iqra Tanveer_
+<br/>
+
 ## Overview
 
 Ancient Cursed Collecting is a 2D top-down action-adventure video game featuring escape room gameplay.
