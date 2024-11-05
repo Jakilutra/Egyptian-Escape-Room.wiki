@@ -157,6 +157,7 @@ Rather than triggering based on the point thresholds, the gemstone locations and
 
 ![IMG_1975](https://github.com/user-attachments/assets/32e0dd12-57fe-43ca-8e23-ecae46758bd5)
 
+![IMG_1979](https://github.com/user-attachments/assets/986ce1fd-851a-413b-a4b2-bb0b2937f478)
 
 ## Puzzle 5: Yacumama’s Final Test
 
