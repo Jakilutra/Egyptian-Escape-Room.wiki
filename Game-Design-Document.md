@@ -161,7 +161,7 @@ Rather than triggering based on the point thresholds, the gemstone locations and
 
 ## Puzzle 5: Yacumama’s Final Test
 
-In the final puzzle, all the mechanics from the previous puzzles are used, in addition to rotating parts of the floor.
+In the final puzzle, all the mechanics from the previous puzzles are used, in addition to rotating parts of the floor. The rotations can either be by value or timed.
 
 ## Escape the Temple!
 
