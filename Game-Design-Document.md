@@ -163,6 +163,9 @@ Rather than triggering based on the point thresholds, the gemstone locations and
 
 In the final puzzle, all the mechanics from the previous puzzles are used, in addition to rotating parts of the floor. The rotations can either be by value or be timed and 5 seconds apart.
 
+![IMG_1985](https://github.com/user-attachments/assets/08e2b6ca-7fdc-4509-8a58-3eb6d8d3410c)
+
+
 ## Escape the Temple!
 
 With your inventory maxed out, it’s time to escape!
