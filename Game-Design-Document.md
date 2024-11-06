@@ -288,15 +288,29 @@ Rather than triggering based on the point thresholds, the gemstone locations and
 
 ![IMG_1975](https://github.com/user-attachments/assets/32e0dd12-57fe-43ca-8e23-ecae46758bd5)
 
-### Set 1
+## Set 1
+
+For set 1, you just want to speed through every gem while avoiding every snake.
 
 ### Set 2
 
+For the puzzle's second set, you have to decide whether to wait the 10 seconds out or get some gems beyond the enemy snake barrier. 
+
 ### Set 3
+
+In the third set, the gates are unlocked to the right, so you are tempted to go through them to get all the A's, but will that be time-efficient when you realize all the B's are compact together at the top? The B's will inevitably switch to A's once the 10 seconds is up.
 
 ### Set 4
 
+For the fourth set, you collect the non-diamond gems in a snake-like shape. The gate will unlock after 10 seconds, but it's surrounded by snakes. 
+
+Can you get through there or do you have to go back through the snake-like shape you've just gone through? The latter means you have to travel further for the next set. 
+
 ### Set 5
+
+In the final set, the diamond is hidden inside a wall that is permanent. The one catch is it that it time swaps with another gem, which is in a temporarily locked gate.
+
+Once you have 6700 pts, it's time to go to the snake statue and get ready for the final puzzle.
 
 ### Cursed Example
 
