@@ -188,6 +188,14 @@ This puzzle focuses on gemstones being shuffled around when certain points thres
 
 ![IMG_1970](https://github.com/user-attachments/assets/154ddeaf-8700-4881-9684-a9e3d59dee50)
 
+### Set 1
+
+For the first set, the gems swap according to the numbers they are given. These numbers don’t actually appear in the level, so you have to replay to get the hang of things.
+
+So the goal is to navigate the X-shape once to activate the swap, the new gems then replace the old gems, so you don’t have to move to the lower X-shape. You still have to make sure you finish in a good place to start the second set in the upper right though.
+
+### Set 2
+
 ![IMG_1972](https://github.com/user-attachments/assets/e6ac842c-6d7a-41e5-a244-209cdcd7ece6)
 
 
