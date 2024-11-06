@@ -282,6 +282,6 @@ With the player’s inventory maxed out, it’s time to escape! The exit door ma
 
 ## Final Designer Thoughts
 
-I'm a little concerned that things will either be too easy or too difficult with regard to how much time is left on the timer. A
+I'm a little concerned that things will either be too easy or too difficult with regard to how much time is left on the timer.
 
 Although, I can see the power-ups helping mitigate some difficulty later on; and for early puzzles, I can set the player's speed to something reasonable relative to the timer.
