@@ -147,11 +147,12 @@ If they collect a bronze gem, and most of the green gems, the gate will lock, ma
 
 ![IMG_1966](https://github.com/user-attachments/assets/1fb2d25e-9ffc-4a53-96c2-04c72fd6db80)
 
+When the curse activates, green gems appear diamond blue, bronze gems appear silver, silver gems appear bronze, gold gems appear green and diamond gems appear gold.
+
 ### Rewards
 
-**First completion**: 1x Ankh of Anubis
-
-**Subsequent completions** 1x Anti-Curse or Disorder item.
+* 1x Ankh of Anubis (first completion)
+* 1x Anti-Curse or Disorder item (subsequent completions)
 
 ## Puzzle 2: Set’s Shuffling
 
