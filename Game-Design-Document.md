@@ -12,7 +12,7 @@ The story is set in modern day, but is centred around an Egyptian temple built i
 
 One day, the female protagonist, an archaeologist, uncovers part of the roof of this temple buried beneath the sands of the Sahara desert. While kneeling on top of this roof, she claws away at the sand to reveal the head of a statue of a snake. At first, she hypothesises that this could be a temple for Apep, also known as Apophis, the god of disorder. But as she uncovers more of the snake, she notices something strange—the markings on the snake don’t resemble any native Egyptian species. Instead, they appear to resemble those of an anaconda! She attempts to stand, but stumbles and falls down a chute, plunging her deep inside the temple. A series of puzzles now stand in the way of her escaping the temple and making it out alive!
 
-Each puzzle revolves around moving her to collect coloured variants of gemstones in an efficient way and under a time limit which varies for each puzzle. Failure to acquire the necessary gem stone variants within the time limit results in the serpent god’s curse activating, which swaps the colours around of the gemstones randomly. This means the player is not able to tell, outside of memorising, which gemstone variants they are collecting, perhaps resulting in further delay. The player is rewarded with items for completing the puzzles after they collect the necessary gemstones. These items can be used to make successive puzzles or subsections of puzzles easier, or be hoarded for a collector/completionist achievement.
+Each puzzle revolves around moving her to collect coloured variants of gemstones in an efficient way and under a time limit which varies for each puzzle. Failure to acquire the necessary gem stone variants within the time limit results in the serpent god’s curse activating, which swaps the colours around of the gemstones randomly. This means the player is not able to tell, outside of memorising, which gemstone variants they are collecting, perhaps resulting in further delay. The player is rewarded with items for completing puzzles after they collect the necessary gemstones. These items can be used to make successive puzzles or subsections of puzzles easier, or be hoarded for a collector/completionist achievement.
 
 ### Controls & Interface
 
@@ -133,6 +133,15 @@ Although the player can store up to 9 of an item, only 1 of each power-up can be
 This puzzle centres around gates being locked and unlocked based on the current points collected so far. The strategy is to trigger this locking and unlocking at the right points in order to minimise the time spent clearing the puzzle.
 
 ![IMG_1963](https://github.com/user-attachments/assets/3788f9f1-d561-44f0-89d4-7ae185d171e6)
+
+### Set 1
+
+Maximum Points: 92
+Minimum Points: 20
+
+In the first set of gemstones, you have 12 green gems surrounding 3 green or bronze gems. Since bronze gems are only slightly less likely than green gems, there is a good chance at least one is a bronze gem. 
+
+If they collect a bronze gem, and most of the green gems, the gate will lock, making their route slightly harder. Also the next set is to the lower right, so this puzzle is designed to nudge the player towards missing some gems early and then going back for them to complete the set.
 
 ![IMG_1966](https://github.com/user-attachments/assets/1fb2d25e-9ffc-4a53-96c2-04c72fd6db80)
 
