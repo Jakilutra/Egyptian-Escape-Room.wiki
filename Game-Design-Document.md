@@ -147,11 +147,10 @@ If they collect a bronze gem, and most of the green gems, the gate will lock, ma
 
 ![IMG_1966](https://github.com/user-attachments/assets/1fb2d25e-9ffc-4a53-96c2-04c72fd6db80)
 
-
-
 ### Rewards
 
 **First completion**: 1x Ankh of Anubis
+
 **Subsequent completions** 1x Anti-Curse or Disorder item.
 
 ## Puzzle 2: Set’s Shuffling
