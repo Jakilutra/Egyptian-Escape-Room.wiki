@@ -226,6 +226,8 @@ For the last set, you just have to speed towards the gold and the diamonds basic
 
 ![IMG_1972](https://github.com/user-attachments/assets/e6ac842c-6d7a-41e5-a244-209cdcd7ece6)
 
+The green gems appear bronze, the bronze gems appear gold, the silver gems appear diamond blue, the gold gems appear green and the diamond gem appears silver.
+
 ### Rewards
 
 * 1x Staff of Set (first completion)
@@ -238,9 +240,17 @@ This puzzle introduces enemy snakes, while featuring the gates and shuffling int
 
 ![IMG_1957](https://github.com/user-attachments/assets/5e5d83eb-46af-4422-89f4-4fd2f23566f6)
 
+## Set 1
+
+* **Total Points:** 20
+
+In set 1, the concept of the snakes is introduced. You simply have to dodge the snakes while collecting the 20 green gems. The gate unlocks to signify it is ready for set 2.
+
+## Set 2
+
+* **Total Points:** 2090
+
 ![IMG_1968](https://github.com/user-attachments/assets/535ed11d-2642-4930-83aa-c45cf79c313d)
-
-
 
 ## Puzzle 4: Apep’s Revenge
 
