@@ -334,15 +334,29 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 
 ### Set 1
 
+* **Total Points:** 1710
 
+In the first set, you'll probably want to navigate through all the other gems to get to the diamond gem. This will trigger both a rotation and shuffle.  The shuffle will get you an outlier green gem and you can mop up the rest after.
 
 ### Set 2
 
+* **Total Points:** 2350
+
+For the second set, there's the potential for a gate, which you can't see down fully, to waste a bit of time after you get the gold and silver gems. It also blocks the other gems until you collect them.
+
+The final thing is to take into account a time shuffle the swap three gems with another three. Collecting all gems will unlock the gate.
+
 ### Set 3
+
+In the third set, the idea of a timed rotation is a introduced. So the idea is to take this rotation into account when you are collecting the gems on the square. There is also a time shuffle that mixed in gold and silver gems amongst the green ones.
 
 ### Set 4
 
+In the fourth set, you have to decide whether it's best to go left or right basically, before climbing on the rotating rectangle.
+
 ### Set 5
+
+And finally, in the final set, you mostly collect gems on the rotating squares, while waiting for the snakes to pass and for your path to the final snake statue to be revealed. Collecting every gem is required.
 
 ### Cursed Example
 
