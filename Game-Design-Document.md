@@ -174,7 +174,7 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 
 ## Escape the Temple!
 
-With the player’s inventory maxed out, it’s time to escape! The exit door magically unlocks, sensing the player’s true worthiness. Beyond the door, a tunnel then leads to the outside.
+With the player’s inventory maxed out, it’s time to escape! The exit door magically unlocks, sensing the player’s true worthiness. Beyond the door, a tunnel then leads to the outside. The player is then met with this screen:
 
 ![IMG_2001](https://github.com/user-attachments/assets/b220ea09-41d7-4fdf-90e2-589544822580)
 
