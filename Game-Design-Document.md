@@ -240,15 +240,26 @@ This puzzle introduces enemy snakes, while featuring the gates and shuffling int
 
 ![IMG_1957](https://github.com/user-attachments/assets/5e5d83eb-46af-4422-89f4-4fd2f23566f6)
 
-## Set 1
+### Set 1
 
 * **Total Points:** 20
 
 In set 1, the concept of the snakes is introduced. You simply have to dodge the snakes while collecting the 20 green gems. The gate unlocks to signify it is ready for set 2.
 
-## Set 2
+### Set 2
 
 * **Total Points:** 2090
+
+In this second set, collecting any gold gem or several silver ones will trigger the shuffle. The aim is to find a quick path while also avoiding the snakes.
+
+### Set 3
+
+* **Total Points:** 3260
+
+For the third set, 20 more points will trigger the gate unlocking. There's also a shuffle happening after collecting the second gold gem. So, you will have to consider how many gems you collect before the gate and what order to collect the gems actually within the gate, in order for you to have a good path to set 3.
+
+### Set 4
+
 
 ![IMG_1968](https://github.com/user-attachments/assets/535ed11d-2642-4930-83aa-c45cf79c313d)
 
