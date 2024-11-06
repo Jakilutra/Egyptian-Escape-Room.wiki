@@ -190,11 +190,37 @@ This puzzle focuses on gemstones being shuffled around when certain points thres
 
 ### Set 1
 
+* **Total Points:** 1250
+
 For the first set, the gems swap according to the numbers they are given. These numbers don’t actually appear in the room, so you have to replay to get the hang of things.
 
 So the goal is to navigate the X-shape once to activate the swap, the new gems then replace the old gems, so you don’t have to move to the lower X-shape. You still have to make sure you finish in a good place to start the second set in the upper right though.
 
 ### Set 2
+
+* **Total Points:** 1360
+
+In the second set, the idea is to go around the first loop twice. If you start with the 5 greens (10, 9, 8, 7, 6) and then move to the bronzes, you don't exceed 1300 until the last bronze. You can then go around the same loop collecting the other 10 pairs which have been swapped in.
+
+### Set 3
+
+* **Maximum Points:** 2516
+* **Minimum Points:** 2026
+
+For the third, the idea is to leave the gold gem until last in the left part, so the shuffle is only forced at the end.
+
+### Set 4
+
+* **Maximum Points:** 3780
+* **Minimum Points:** 3290
+
+In the forth, if you already have a high points total, you are forced to move right; but as long as you leave the number 3 gold to the end, you only have to move for the 3, 4, 5 tiles on the right.
+
+### Set 5
+
+* **Total Points:** 6840
+
+For the last set, you just have to speed towards the gold and the diamonds basically, as the what will net you 3000 points. If you are on the minimum points, you still only need a bronze more. Once you have 6300 points, you can clear the puzzle without having to collect all 100 gems.
 
 ![IMG_1972](https://github.com/user-attachments/assets/e6ac842c-6d7a-41e5-a244-209cdcd7ece6)
 
