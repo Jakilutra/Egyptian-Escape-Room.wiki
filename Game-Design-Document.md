@@ -288,7 +288,25 @@ Rather than triggering based on the point thresholds, the gemstone locations and
 
 ![IMG_1975](https://github.com/user-attachments/assets/32e0dd12-57fe-43ca-8e23-ecae46758bd5)
 
+### Set 1
+
+### Set 2
+
+### Set 3
+
+### Set 4
+
+### Set 5
+
+### Cursed Example
+
 ![IMG_1979](https://github.com/user-attachments/assets/986ce1fd-851a-413b-a4b2-bb0b2937f478)
+
+### Rewards
+
+* 1x Halo of Ra (first completion)
+* 1x Any Power-up item (subsequent completions)
+* 5x Spare Gemstones
 
 ## Puzzle 5: Yacumama’s Final Test
 
@@ -296,8 +314,25 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 
 ![IMG_1992](https://github.com/user-attachments/assets/f649e30d-6758-48dd-86ea-c70f90d7df4b)
 
+### Set 1
+
+### Set 2
+
+### Set 3
+
+### Set 4
+
+### Set 5
+
+### Cursed Example
+
 ![IMG_1989](https://github.com/user-attachments/assets/f0e2c657-c1d2-456d-947b-e6e3faa80a2c)
 
+### Rewards
+
+* 1x Star of Nut (first completion)
+* 1x Any Power-up item (subsequent completions)
+* 5x Spare Gemstones
 
 ## Escape the Temple!
 
