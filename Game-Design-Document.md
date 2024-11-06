@@ -316,6 +316,8 @@ Once you have 6700 pts, it's time to go to the snake statue and get ready for th
 
 ![IMG_1979](https://github.com/user-attachments/assets/986ce1fd-851a-413b-a4b2-bb0b2937f478)
 
+All the gems turn gold, so it's impossible to tell which is which.
+
 ### Rewards
 
 * 1x Halo of Ra (first completion)
@@ -329,6 +331,8 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 ![IMG_1992](https://github.com/user-attachments/assets/f649e30d-6758-48dd-86ea-c70f90d7df4b)
 
 ### Set 1
+
+
 
 ### Set 2
 
