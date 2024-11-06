@@ -214,7 +214,7 @@ For the third, the idea is to leave the gold gem until last in the left part, so
 * **Maximum Points:** 3780
 * **Minimum Points:** 3290
 
-In the forth, if you already have a high points total, you are forced to move right; but as long as you leave the number 3 gold to the end, you only have to move for the 3, 4, 5 tiles on the right.
+In the fourth, if you already have a high points total, you are forced to move right; but as long as you leave the number 3 gold to the end, you only have to move for the 3, 4, 5 tiles on the right.
 
 ### Set 5
 
@@ -222,8 +222,15 @@ In the forth, if you already have a high points total, you are forced to move ri
 
 For the last set, you just have to speed towards the gold and the diamonds basically, as the what will net you 3000 points. If you are on the minimum points, you still only need a bronze more. Once you have 6300 points, you can clear the puzzle without having to collect all 100 gems.
 
+### Cursed Example
+
 ![IMG_1972](https://github.com/user-attachments/assets/e6ac842c-6d7a-41e5-a244-209cdcd7ece6)
 
+### Rewards
+
+* 1x Staff of Set (first completion)
+* 1x Anti-Curse or Disorder item (subsequent completions)
+* 5x Spare Gemstones
 
 ## Puzzle 3: Apep’s Snakes
 
