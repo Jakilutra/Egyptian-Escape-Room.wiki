@@ -332,6 +332,8 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 
 ![IMG_1992](https://github.com/user-attachments/assets/f649e30d-6758-48dd-86ea-c70f90d7df4b)
 
+* Shuffle 2 is meant to be 3700 pts.
+
 ### Set 1
 
 * **Total Points:** 1710
@@ -348,15 +350,25 @@ The final thing is to take into account a time shuffle the swap three gems with 
 
 ### Set 3
 
+* **Total Points:** 3680
+
 In the third set, the idea of a timed rotation is a introduced. So the idea is to take this rotation into account when you are collecting the gems on the square. There is also a time shuffle that mixed in gold and silver gems amongst the green ones.
 
 ### Set 4
 
+* **Total Points:** 4810
+
 In the fourth set, you have to decide whether it's best to go left or right basically, before climbing on the rotating rectangle.
+
+This is a real test of managing multiple different timings.
 
 ### Set 5
 
+* **Total Points:** 6840
+
 And finally, in the final set, you mostly collect gems on the rotating squares, while waiting for the snakes to pass and for your path to the final snake statue to be revealed. Collecting every gem is required.
+
+Collecting the gold gem to the left before the silver one in the top right is a possibility.
 
 ### Cursed Example
 
