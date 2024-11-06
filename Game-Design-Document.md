@@ -276,6 +276,8 @@ The shuffle will trigger straight away. You just have to hope a diamond or gold 
 
 ![IMG_1968](https://github.com/user-attachments/assets/535ed11d-2642-4930-83aa-c45cf79c313d)
 
+The green and bronze gems turn diamond blue, the silver and gold gems turn green, and the diamond gem turns bronze.
+
 ### Rewards
 
 * 1x Eye of Apep (first completion)
