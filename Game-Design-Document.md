@@ -150,6 +150,26 @@ If they collect a bronze gem, and most of the green gems, the gate will lock, ma
 
 For the second set, a gate is locked preventing the gold gem from being acquired quickly. The player is forced to move around the perimeter, quite possibly having to pick up both silver gems so that the gate unlocks.
 
+### Set 3
+
+* **Maximum Points:** 3982
+* **Minimum Points:** 3910
+
+In the third set, there’s an unlock-able gate if you collect 1000 pts. The only way to unlock is to collect another gold gem first.
+
+### Set 4
+
+* **Maximum Points:** 5722
+* **Minimum Points:** 5650
+
+This fourth set tests you to determine which side to collect first, the silver side or the gold side. It turns out the gold side is the better option: 1040 vs 700. You’ll still need to grab a silver first if you want to ensure the unlocking though.
+
+### Set 5
+
+* **Total Points:** 6840
+
+The final set takes you through a corridor-esque gate where you collect the remaining gems. The diamond gem awaits you at the end!
+
 ### Cursed Example
 
 ![IMG_1966](https://github.com/user-attachments/assets/1fb2d25e-9ffc-4a53-96c2-04c72fd6db80)
@@ -160,6 +180,7 @@ When the curse activates, green gems appear diamond blue, bronze gems appear sil
 
 * 1x Ankh of Anubis (first completion)
 * 1x Anti-Curse or Disorder item (subsequent completions)
+* 5x Spare Gemstones
 
 ## Puzzle 2: Set’s Shuffling
 
