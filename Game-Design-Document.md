@@ -288,7 +288,7 @@ Rather than triggering based on the point thresholds, the gemstone locations and
 
 ![IMG_1975](https://github.com/user-attachments/assets/32e0dd12-57fe-43ca-8e23-ecae46758bd5)
 
-## Set 1
+### Set 1
 
 For set 1, you just want to speed through every gem while avoiding every snake.
 
