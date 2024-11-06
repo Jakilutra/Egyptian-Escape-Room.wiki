@@ -266,7 +266,7 @@ In the fourth set, there's not any obvious strategy to employ, but after five gr
 
 ### Set 5
 
-* **Total Points:** 6480
+* **Total Points:** 6840
 
 For the final set, the gems can be any non-green one (since all 40 green ones have been placed already) or non-diamond one. You don't need every gem, so as long as you can get all the gold and most of the silver, you can head to to the snake statue after collecting the diamond gem.
 
