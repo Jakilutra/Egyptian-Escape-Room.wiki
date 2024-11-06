@@ -141,9 +141,18 @@ Minimum Points: 20
 
 In the first set of gemstones, you have 12 green gems surrounding 3 green or bronze gems. Since bronze gems are only slightly less likely than green gems, there is a good chance at least one is a bronze gem. 
 
-If they collect a bronze gem, and most of the green gems, the gate will lock, making their route slightly harder. Also the next set is to the lower right, so this puzzle is designed to nudge the player towards missing some gems early and then going back for them to complete the set.
+If they collect a bronze gem, and most of the green gems, the gate will lock, making their route slightly harder. Also the next set is to the lower right, so this puzzle is designed to nudge the player towards deliberately missing some gems early and then going back for them to complete the set.
+
+### Cursed Example
 
 ![IMG_1966](https://github.com/user-attachments/assets/1fb2d25e-9ffc-4a53-96c2-04c72fd6db80)
+
+
+
+### Rewards
+
+**First completion**: 1x Ankh of Anubis
+**Subsequent completions** 1x Anti-Curse or Disorder item.
 
 ## Puzzle 2: Set’s Shuffling
 
