@@ -260,8 +260,27 @@ For the third set, 20 more points will trigger the gate unlocking. There's also 
 
 ### Set 4
 
+* **Total Points:** 3490
+
+In the fourth set, there's not any obvious strategy to employ, but after five green gems or any 1 bronze gem, a 4-way shuffle will happen according to a gem's number. 
+
+### Set 5
+
+* **Total Points:** 6480
+
+For the final set, the gems can be any non-green one (since all 40 green ones have been placed already) or non-diamond one. You don't need every gem, so as long as you can get all the gold and most of the silver, you can head to to the snake statue after collecting the diamond gem.
+
+The shuffle will trigger straight away. You just have to hope a diamond or gold aren't shuffled to the final four gem tiles. 
+
+### Cursed Example
 
 ![IMG_1968](https://github.com/user-attachments/assets/535ed11d-2642-4930-83aa-c45cf79c313d)
+
+### Rewards
+
+* 1x Eye of Apep (first completion)
+* 1x Anti-Curse or Disorder item (subsequent completions)
+* 5x Spare Gemstones
 
 ## Puzzle 4: Apep’s Revenge
 
