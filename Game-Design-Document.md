@@ -348,6 +348,8 @@ In the final puzzle, all the mechanics from the previous puzzles are used, in ad
 
 ![IMG_1989](https://github.com/user-attachments/assets/f0e2c657-c1d2-456d-947b-e6e3faa80a2c)
 
+All the gems turn green this time!
+
 ### Rewards
 
 * 1x Star of Nut (first completion)
