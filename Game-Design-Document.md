@@ -136,12 +136,19 @@ This puzzle centres around gates being locked and unlocked based on the current 
 
 ### Set 1
 
-Maximum Points: 92
-Minimum Points: 20
+* **Maximum Points:** 92
+* **Minimum Points:** 20
 
 In the first set of gemstones, you have 12 green gems surrounding 3 green or bronze gems. Since bronze gems are only slightly less likely than green gems, there is a good chance at least one is a bronze gem. 
 
-If they collect a bronze gem, and most of the green gems, the gate will lock, making their route slightly harder. Also the next set is to the lower right, so this puzzle is designed to nudge the player towards deliberately missing some gems early and then going back for them to complete the set.
+If they collect a bronze gem, and most of the green gems, the gate will lock, making their route slightly harder. Also the next set is to the lower right, so this part of the puzzle is designed to nudge the player towards deliberately missing some gems early and then going back for them to complete the set.
+
+### Set 2
+
+* **Maximum Points:** 709
+* **Minimum Points:** 637
+
+For the second set, a gate is locked preventing the gold gem from being acquired quickly. The player is forced to move around the perimeter, quite possibly having to pick up both silver gems so that the gate unlocks.
 
 ### Cursed Example
 
